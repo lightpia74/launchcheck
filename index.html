@@ -1074,6 +1074,7 @@ LC.diagnose = function (a) {
   'use strict';
 
   var MODE = (window.LC_MODE === 'pro') ? 'pro' : 'demo';
+  var WORD_TRIAL = '체험판';
   var KEY = 'launchcheck.v1';
   var state = defaultState();
 
@@ -1344,7 +1345,7 @@ LC.diagnose = function (a) {
     }
     el.innerHTML =
       '<div class="pro-grid">' +
-      '<div class="card"><h3>체험판에서 되는 것</h3><ul class="todos">' +
+      '<div class="card"><h3>' + WORD_TRIAL + '에서 되는 것</h3><ul class="todos">' +
       '<li>진단 20여 항목과 법적 근거</li><li>개인정보 처리방침 초안 생성·복사</li><li>출시 전 점검표</li></ul></div>' +
       '<div class="card accent"><h3>정식판에 들어 있는 것</h3><ul class="todos">' +
       '<li>수집·이용 동의서 세트 (필수/선택·제3자·고유식별·민감·아동)</li>' +
@@ -1355,7 +1356,7 @@ LC.diagnose = function (a) {
       '<li>출시 전 점검표 인쇄본</li></ul>' +
       (window.LC_PAY_URL
         ? '<p class="price">39,000원 <span>1회 결제 · 평생 사용</span></p><p><a class="btn" href="' + esc(window.LC_PAY_URL) + '" target="_blank" rel="noopener">정식판 구매하기</a></p>'
-        : '<p class="hint">판매 채널 등록 후 이 자리에 구매 연결이 붙습니다. 지금은 체험판만 열려 있습니다.</p>' +
+        : '<p class="hint">판매 채널 등록 후 이 자리에 구매 연결이 붙습니다. 지금은 ' + WORD_TRIAL + '만 열려 있습니다.</p>' +
           '<p class="hint" style="margin-top:10px"><b>정식판(39,000원) 출시 알림 신청</b> — 이 페이지에서 이메일을 남기면 공개 당일 알려 드립니다. 입력한 이메일만 전송됩니다.</p>' +
           '<form id="lcWaitlist" action="https://docs.google.com/forms/d/e/1FAIpQLSfe7_yPEbS0BcstMWW1rj_3cm5A-BcM7YhglV_HrN8o5bDCvA/formResponse" method="POST" target="_blank" rel="noopener" style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0">' +
           '<label for="lcWlEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">알림 받을 이메일</label>' +
@@ -1423,7 +1424,7 @@ LC.diagnose = function (a) {
     load();
     document.body.setAttribute('data-mode', MODE);
     var badge = $('#mode-badge');
-    if (badge) badge.textContent = MODE === 'pro' ? '정식판' : '체험판';
+    if (badge) badge.textContent = WORD_TRIAL;
     renderForm();
     bindGlobal();
     var src = $('#sources');
