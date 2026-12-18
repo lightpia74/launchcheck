@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>개인정보 처리방침·AI 고지 만들기 | LaunchCheck</title>
 <meta name="description" content="출시 전에 필요한 개인정보 처리방침과 AI 고지 문구를 무료로 만들고, 필요한 조치를 진단합니다. 회원가입 없이 브라우저에서만 동작합니다.">
-<link rel="canonical" href="https://lightpia74.github.io/launchcheck/">
-<meta property="og:url" content="https://lightpia74.github.io/launchcheck/">
 <meta property="og:title" content="개인정보 처리방침·AI 고지 만들기 | LaunchCheck">
 <meta property="og:description" content="출시 전에 필요한 개인정보 처리방침과 AI 고지 문구를 무료로 만들고, 필요한 조치를 진단합니다. 회원가입 없이 브라우저에서만 동작합니다.">
 <meta property="og:type" content="website">
@@ -181,6 +179,7 @@ details p{margin:8px 0 0;font-size:13px;color:#374151}
     </div>
     <div class="top-right">
       <span id="mode-badge" class="mode">체험판</span>
+      <button id="langBtn" class="btn ghost small" type="button" aria-label="Language / 언어">EN</button>
       <button id="btn-backup" class="btn ghost small" type="button">설정 백업</button>
       <button id="btn-restore" class="btn ghost small" type="button">불러오기</button>
       <input id="file-restore" type="file" accept="application/json" hidden>
@@ -264,6 +263,67 @@ details p{margin:8px 0 0;font-size:13px;color:#374151}
     <p class="hint">법령·고시는 바뀝니다. 이 도구는 2026-12-15 기준으로 작성되었으며, 게시 전 최신 원문을 확인하세요.</p>
   </section>
 </main>
+
+<!-- 2026-12-19 English mode (KR/EN toggle) — 영어권 사용자용 요약·가격(USD)·대기자 -->
+<section id="lc-en" class="wrap" hidden style="padding-top:18px;padding-bottom:36px">
+  <p style="font-size:12px;font-weight:700;color:var(--brand);letter-spacing:.06em;margin:0 0 4px">LAUNCHCHECK · ENGLISH</p>
+  <h1>Privacy &amp; AI notice check before you launch in Korea</h1>
+  <p class="lead">LaunchCheck turns a ~10-question check on your service into the actions you need under Korea's <b>Personal Information Protection Act (PIPA)</b> and <b>AI Framework Act</b> — with article references — and drafts 7 documents: privacy policy, consent set, outsourcing contract, internal management plan, breach response, AI disclosure pack and a pre-launch checklist. Free to try; every answer stays in your browser.</p>
+  <div class="pro-grid" style="margin-top:12px">
+    <div class="card">
+      <h3>What it checks (with legal basis)</h3>
+      <ul class="todos">
+        <li>Privacy policy — PIPA Art. 30 · Privacy officer (CPO) — Art. 31</li>
+        <li>Security safeguards — Art. 29 · Retention &amp; destruction — Art. 21</li>
+        <li>Access / correction / deletion requests — Arts. 35–37</li>
+        <li>Breach response &amp; notice — Art. 34</li>
+        <li>Consent to collect &amp; use — Arts. 15, 22; third-party provision — Art. 17</li>
+        <li>Unique identification info — Art. 24; sensitive info — Art. 23; children under 14 — Art. 22-2</li>
+        <li>Outsourcing (DPA) — Art. 26; overseas transfer — Art. 28-8; internal management plan — Art. 29</li>
+        <li>CCTV — Art. 25; automated decisions — Art. 37-2</li>
+        <li>AI: pre-notice of AI operation — AI Framework Act Art. 31(1); AI-generated output labelling — Art. 31(2); realistic synthetic content notice — Art. 31(3); high-impact AI review — Art. 34</li>
+      </ul>
+    </div>
+    <div class="card accent">
+      <h3>7 draft documents</h3>
+      <ul class="todos">
+        <li>Privacy policy (free)</li>
+        <li>Pre-launch checklist (free)</li>
+        <li>Consent set (required / optional / third party / unique / sensitive / children)</li>
+        <li>Data processing agreement (DPA) + annex</li>
+        <li>Internal management plan (18 items) + annual review sheet</li>
+        <li>Breach response manual + data-subject notice</li>
+        <li>AI disclosure pack (pre-notice wording, output label, internal policy, pledge, high-impact self-check)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:12px">
+    <h3>How it works</h3>
+    <ol class="todos">
+      <li>Answer about 10 quick questions — service type, data you collect, vendors, AI use.</li>
+      <li>See the actions you need now, each with its legal basis and to-do items.</li>
+      <li>Generate draft documents you can edit and print or save as PDF.</li>
+    </ol>
+    <p class="hint">The full questionnaire and the 7 statutory drafts are written in Korean for the Korean market. Switch back to 한국어 to use the generator — the English view is an overview of the same tool.</p>
+    <p><button id="lc-en-ko" class="btn" type="button">한국어 도구 사용하기 · Open Korean tool</button></p>
+  </div>
+
+  <!--EN-WAITLIST-->
+  <div class="card accent" style="margin-top:12px">
+    <h3>Global early-access price</h3>
+    <p class="price" style="font-size:20px;font-weight:700;margin:8px 0 2px">US$39 <span style="font-size:12px;font-weight:400;color:var(--muted)">one-time · full version (Pro), VAT excl.</span></p>
+    <p class="hint">The Korean page lists the same full version at KRW 39,000. Sales channels (Polar / Lemon Squeezy) are being connected — join the waitlist below and we will email you on launch day. No payment is taken here.</p>
+    <form id="lcEnWaitlist" action="https://docs.google.com/forms/d/e/1FAIpQLSfe7_yPEbS0BcstMWW1rj_3cm5A-BcM7YhglV_HrN8o5bDCvA/formResponse" method="POST" target="_blank" rel="noopener" style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0">
+      <label for="lcEnEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Email for the launch alert</label>
+      <input id="lcEnEmail" type="email" name="entry.1834814202" required placeholder="Your email" autocomplete="email" style="flex:1 1 200px;min-width:0;font:inherit;font-size:14px;padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:#fff">
+      <button class="btn" type="submit">Notify me</button>
+    </form>
+  </div>
+  <!--/EN-WAITLIST-->
+
+  <p class="hint" style="margin-top:12px">LaunchCheck · Generates reference drafts based on Korean official sources (as of 2026-12-15) — not legal advice. Confirm the latest statutes and have a professional review before publishing or signing.</p>
+</section>
 
 <!--TB-SIBLINGS-->
 <section class="tbsib" id="siblings" aria-label="함께 쓰는 무료 도구">
@@ -1459,6 +1519,42 @@ LC.diagnose = function (a) {
     switchTab(state.tab || 'form');
     update();
   });
+})();
+</script>
+
+<script>
+(function () {
+  var b = document.getElementById('langBtn');
+  var en = document.getElementById('lc-en');
+  var main = document.querySelector('main.wrap');
+  var tabs = document.querySelector('nav.tabs');
+  var foot = document.querySelector('footer.foot p');
+  var brandSmall = document.querySelector('.brand small');
+  var koChrome = [document.getElementById('btn-backup'), document.getElementById('btn-restore'), document.getElementById('mode-badge')];
+  if (!b || !en) return;
+  var origFoot = foot ? foot.textContent : '';
+  var origBrand = brandSmall ? brandSmall.textContent : '';
+  function setEn(on) {
+    document.documentElement.lang = on ? 'en' : 'ko';
+    en.hidden = !on;
+    if (main) main.style.display = on ? 'none' : '';
+    if (tabs) tabs.style.display = on ? 'none' : '';
+    koChrome.forEach(function (el) { if (el) el.style.display = on ? 'none' : ''; });
+    if (foot) foot.textContent = on ? 'LaunchCheck · Generates reference drafts — not legal advice.' : origFoot;
+    if (brandSmall) brandSmall.textContent = on ? 'Pre-launch privacy & AI notice check' : origBrand;
+    b.textContent = on ? '한국어' : 'EN';
+    try { localStorage.setItem('lc_lang', on ? 'en' : 'ko'); } catch (e) {}
+    window.scrollTo(0, 0);
+  }
+  b.addEventListener('click', function () { setEn(en.hidden); });
+  var koBtn = document.getElementById('lc-en-ko');
+  if (koBtn) koBtn.addEventListener('click', function () { setEn(false); });
+  var want = 'ko';
+  try {
+    var q = new URLSearchParams(location.search).get('lang') || '';
+    want = q || localStorage.getItem('lc_lang') || 'ko';
+  } catch (e) {}
+  if (want === 'en') setEn(true);
 })();
 </script>
 </body>
